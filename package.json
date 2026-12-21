@@ -1,6 +1,6 @@
 {
   "name": "droidrevive",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Diagnóstico y optimización local y reversible de Android mediante ADB",
   "author": "Josephwebs",
   "type": "module",
