@@ -1,0 +1,40 @@
+{
+  "name": "droidrevive",
+  "version": "0.1.0",
+  "description": "Diagnóstico y optimización local y reversible de Android mediante ADB",
+  "author": "Josephwebs",
+  "type": "module",
+  "main": "desktop/electron/main.cjs",
+  "bin": {
+    "droidrevive": "dist/cli/index.js"
+  },
+  "files": ["dist", "profiles", "docs"],
+  "scripts": {
+    "dev": "tsx src/cli/index.ts",
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:desktop": "node --test desktop/electron/security.test.cjs && python3 -m unittest discover -s desktop/tests",
+    "desktop:prepare": "npm run build && python3 scripts/export_webui.py",
+    "desktop": "npm run desktop:prepare && electron .",
+    "dist:desktop": "npm run desktop:prepare && electron-builder --config desktop/electron/electron-builder.yml",
+    "check": "npm run typecheck && npm test && npm run test:desktop && npm run build"
+  },
+  "engines": { "node": ">=22.12" },
+  "dependencies": {
+    "commander": "^14.0.2",
+    "zod": "^4.3.6"
+  },
+  "overrides": {
+    "tar": "^8.0.2"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.16"
+  }
+}

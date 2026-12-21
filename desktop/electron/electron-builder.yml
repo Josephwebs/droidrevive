@@ -1,0 +1,36 @@
+appId: com.josephwebs.droidrevive
+productName: DroidRevive
+copyright: Copyright © 2026 Josephwebs
+asar: false
+npmRebuild: false
+directories:
+  output: release
+files:
+  - dist/**/*
+  - profiles/**/*
+  - desktop/electron/**/*
+  - node_modules/**/*
+  - package.json
+extraMetadata:
+  main: desktop/electron/main.cjs
+mac:
+  category: public.app-category.utilities
+  target:
+    - dmg
+    - zip
+  artifactName: ${productName}-${version}-macOS-${arch}.${ext}
+win:
+  target:
+    - nsis
+  artifactName: ${productName}-${version}-Windows-${arch}.${ext}
+nsis:
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+linux:
+  category: Utility
+  target:
+    - AppImage
+    - deb
+  artifactName: ${productName}-${version}-Linux-${arch}.${ext}
