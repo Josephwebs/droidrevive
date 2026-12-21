@@ -30,6 +30,7 @@ nsis:
   createStartMenuShortcut: true
 linux:
   category: Utility
+  maintainer: Josephwebs <81910265+Josephwebs@users.noreply.github.com>
   target:
     - AppImage
     - deb

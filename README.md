@@ -35,7 +35,7 @@ Descarga el instalador de tu sistema desde [Releases](https://github.com/Josephw
 - macOS Apple Silicon: `DroidRevive-*-macOS-arm64.dmg` o `.zip`
 - macOS Intel: `DroidRevive-*-macOS-x64.dmg` o `.zip`
 - Windows x64: `DroidRevive-*-Windows-x64.exe`
-- Linux x64: `DroidRevive-*-Linux-x64.AppImage` o `.deb`
+- Linux x64: `DroidRevive-*-Linux-x86_64.AppImage` o `DroidRevive-*-Linux-amd64.deb`
 
 Los instaladores no incluyen ADB: instala Android SDK Platform-Tools desde el enlace oficial que muestra la aplicación si ADB no está disponible. Las versiones publicadas no están firmadas ni notarizadas; el sistema operativo puede advertirlo al abrirlas.
 
